@@ -1,0 +1,22 @@
+@media (max-width: 1200px) {
+    .cart {
+       display: grid;
+       grid-template-columns: repeat(8, 1fr);
+    }
+
+    .cart__content {
+        grid-column: span 8;
+    }
+
+    .cart__form {
+        grid-column: span 4;
+    }
+
+    .cart__form-submit {
+        margin: 18px auto;
+    }
+
+    .link-box__bottom-link--mob {
+        display: none;
+    }
+}

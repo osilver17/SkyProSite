@@ -1,0 +1,16 @@
+
+
+@media (min-width: 1201px) and (max-width: 1240px) {
+  .top, .footer, .link-box, .product-box, .furn-for, .cart, .product-content {
+    padding-left: calc(50% - 580px);
+    padding-right: calc(50% - 580px);
+  }
+
+  .product-box__heading {
+    text-align: center;
+  }
+
+  .product-content {
+    justify-content: space-around;
+  }
+}
